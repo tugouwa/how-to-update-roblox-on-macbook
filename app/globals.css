@@ -114,6 +114,14 @@ input::placeholder, textarea::placeholder { color: var(--muted); }
 
 /* ── The tool: select a symptom, its path row appears in place ────────── */
 .ss-tool-label { display: block; font-weight: 600; margin-bottom: 10px; }
+/* Stacked controls need a visible vertical gap: the select and the run
+   button are separate actions and must not touch at their edges. */
+.ss-tool > select {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: 30rem;
+  margin-block-end: 14px;
+}
 .ss-hint { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
 .path-row {
   margin-top: 18px; padding: 16px 18px; background: var(--surface-alt);
@@ -128,10 +136,17 @@ input::placeholder, textarea::placeholder { color: var(--muted); }
 .split { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: start; }
 aside.sticky { position: sticky; top: 24px; font-size: 14px; color: var(--muted); }
 aside.sticky strong { color: var(--text); }
-aside.sticky a { color: var(--secondary); }
+aside.sticky a { color: var(--secondary); text-decoration: underline; text-underline-offset: 3px; }
 aside.sticky ul { list-style: none; padding: 0; margin: 10px 0 0; }
 aside.sticky li { margin-bottom: 6px; }
 @media (max-width: 860px) { .split { grid-template-columns: 1fr; } aside.sticky { position: static; } }
+
+/* Inline copy links ([text](href) in frozen copy) are distinguishable without colour */
+main p a, main li a, main td a {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
 /* ── Path cards ───────────────────────────────────────────────────────── */
 .duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 20px 0 0; }
