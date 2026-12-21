@@ -61,3 +61,13 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-62ac5bbe-cb0-how-to-update-r.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "how-to-update-roblox-on-macbook"
+database_id = "1de74ef5-c6d3-466d-aaac-0e78196ebe6e"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "how-to-update-roblox-prod"
+database_id = "618827cb-d982-4ae9-a84d-125dc46103a3"

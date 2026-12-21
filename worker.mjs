@@ -196,12 +196,94 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// ── The site's own API ─────────────────────────────────────────────────────
+// POST /api/_site/contact — the contact form. Each message lands in the D1
+// bound as DB (table shipsite_contact_messages), rate-limited per visitor.
+// POST /api/_site/events — the events kit's aggregate ping; accepted and
+// dropped, because this site's backend contract declares no event storage and
+// aggregate mode keeps no identifiers.
+// GET on either route answers with a redirect to /contact/ so a visitor who
+// opens one sees a page, never raw JSON or an error.
+
+const CONTACT_LIMIT = 3;
+const CONTACT_WINDOW_MS = 10 * 60 * 1000;
+const contactHits = new Map();
+
+function contactRateLimited(key) {
+  const now = Date.now();
+  const hits = (contactHits.get(key) || []).filter((t) => now - t < CONTACT_WINDOW_MS);
+  if (hits.length >= CONTACT_LIMIT) {
+    contactHits.set(key, hits);
+    return true;
+  }
+  hits.push(now);
+  contactHits.set(key, hits);
+  if (contactHits.size > 5000) contactHits.clear();
+  return false;
+}
+
+function apiResponse(status, body, extraHeaders) {
+  const headers = new Headers(extraHeaders ?? {});
+  headers.set("Cache-Control", "no-store");
+  headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+  headers.set("X-Content-Type-Options", "nosniff");
+  headers.set("X-Robots-Tag", "noindex, nofollow");
+  return new Response(body === null ? null : JSON.stringify(body), { status, headers });
+}
+
+function randomId(prefix) {
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  return prefix + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function handleContactPost(request, env) {
+  if (!env.DB) return apiResponse(503, { error: "storage_unavailable" });
+  const key = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (contactRateLimited(key)) return apiResponse(429, { error: "rate_limited" });
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return apiResponse(400, { error: "invalid_input" });
+  }
+  const message = typeof body?.message === "string" ? body.message.trim() : "";
+  if (!message || message.length > 2000) return apiResponse(400, { error: "invalid_input" });
+  const email = typeof body?.email === "string" ? body.email.trim().slice(0, 200) : "";
+  if (email && !/^\S+@\S+\.\S+$/.test(email)) return apiResponse(400, { error: "invalid_input" });
+  const pagePath = typeof body?.page_path === "string" ? body.page_path.trim().slice(0, 200) : "/";
+  const stepRef = typeof body?.step_ref === "string" ? body.step_ref.trim().slice(0, 100) : "";
+  const payload = JSON.stringify({ email, message, page_path: pagePath, step_ref: stepRef });
+  try {
+    await env.DB.prepare(
+      "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?1, ?2, ?3, ?4)"
+    ).bind(randomId("msg_"), pagePath, payload, new Date().toISOString()).run();
+  } catch (error) {
+    console.warn("contact-insert-failed:", error?.message ?? String(error));
+    return apiResponse(503, { error: "storage_unavailable" });
+  }
+  return apiResponse(200, { ok: true });
+}
+
+async function handleApi(request, env) {
+  const { pathname } = new URL(request.url);
+  if (pathname !== "/api/_site/contact" && pathname !== "/api/_site/events") return null;
+  if (request.method === "GET" || request.method === "HEAD") {
+    return apiResponse(302, null, new Headers({ Location: new URL("/contact/", request.url).href }));
+  }
+  if (request.method !== "POST") return apiResponse(405, { error: "method_not_allowed" });
+  if (pathname === "/api/_site/events") return apiResponse(204, null);
+  return handleContactPost(request, env);
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const api = await handleApi(request, env);
+    if (api) return api;
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
