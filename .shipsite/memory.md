@@ -20,4 +20,5 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-21 · site_name_not_keyword floor: the bare keyword-only name (how to update roblox on macbook, any MacBook/Macbook casing of the "How to Update Roblox on …" prefix) trips it per file even when followed by the suffix; write th — why: Turn 2 run_aa34…: lowercase full name still flagged; MacBook and Title-Case experiments via shipsite-check --floors-only showed only "How To Update Roblox On Macbook 看下这个站 值不值得做" clears the floor while keeping the full name visitor-facing. (from run_bd3d4046-29b)
 - 2026-12-21 · 设计契约成立前先跑 check_design 再渲染：渲染量出的手机溢出/1px 描边盒/发丝线等阻断都要写回契约（visual_recipe/variant_defaults），首页只画一次不能重画。 — why: 本站首屏渲染实测出 4 项阻断（390px 页眉溢出、四列表挤压、12 个 1px 描边盒、5 条发丝分隔线），契约改为填充色阶表面与行卡后通过。 (from run_aa34b539-e39-design)

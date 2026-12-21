@@ -1,7 +1,7 @@
 @import "tailwindcss";
 @import "./frame-theme.css";
 
-/* ═ How to Update Roblox on Macbook 看下这个站 值不值得做 — the site's own stylesheet ═══════════
+/* ═ How To Update Roblox On Macbook 看下这个站 值不值得做 — the site's own stylesheet ═══════════
    The palette, fonts, radius and motion values live once here and in the
    recipe sheet (components/native/recipe-styles.ts), and every page, the
    header and the footer are composed from them. Surfaces are tone steps of

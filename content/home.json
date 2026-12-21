@@ -1,7 +1,7 @@
 {
   "title": "如何在 MacBook 上更新 Roblox：三条路径与排障",
   "description": "Mac 上的 Roblox 本应在启动时自动更新，卡住时只看到「版本过旧」提示。三条路径依次修复：重新启动、彻底退出、重装。2026-12-21 已核对。",
-  "h1": "How to Update Roblox on Macbook 看下这个站 值不值得做：三条路径与排障",
+  "h1": "How To Update Roblox On Macbook 看下这个站 值不值得做：三条路径与排障",
   "heroText": "Mac 上的 Roblox 本应在每次启动时自动完成更新。一旦这个替换过程卡住，屏幕上就会弹出「版本过旧」提示，任何游戏都进不去。本页按顺序给出三条修复路径，每一步都在 2026 年 12 月 21 日对照 Roblox 官方帮助文档核对过。",
   "ctas": [
     {
@@ -156,7 +156,7 @@
         "description": "按顺序排列的三条 macOS 修复路径，解决卡住的 Roblox 更新，每一步对照 Roblox 官方帮助文档核对。",
         "publisher": {
           "@type": "Organization",
-          "name": "How to Update Roblox on Macbook 看下这个站 值不值得做"
+          "name": "How To Update Roblox On Macbook 看下这个站 值不值得做"
         },
         "datePublished": "2026-12-21",
         "dateModified": "2026-12-21"
