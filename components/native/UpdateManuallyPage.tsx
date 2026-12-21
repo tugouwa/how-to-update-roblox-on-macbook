@@ -17,6 +17,7 @@ import {
 export default function UpdateManuallyPage({ content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const answer = content.sections.find((s) => s.id === "answer");
+  const pathOne = content.sections.find((s) => s.id === "path-one");
   const steps = content.sections.find((s) => s.id === "steps");
   const notes = content.sections.find((s) => s.id === "notes");
 
@@ -37,6 +38,16 @@ export default function UpdateManuallyPage({ content, config }: NativeRouteProps
               <h2>{answer.title}</h2>
               <Paragraphs text={answer.body} />
               <ItemsCards items={answer.items ?? []} />
+            </div>
+          </section>
+        ) : null}
+
+        {pathOne ? (
+          <section className="ss-section" id={pathOne.id}>
+            <div className="ss-container band-narrow">
+              <h2>{pathOne.title}</h2>
+              <Paragraphs text={pathOne.body} />
+              <StepsList steps={pathOne.steps ?? []} />
             </div>
           </section>
         ) : null}
