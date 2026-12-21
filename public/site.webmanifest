@@ -1,0 +1,16 @@
+{
+  "name": "How to Update Roblox on MacBook",
+  "short_name": "How to Update Roblox on ",
+  "description": "被 Roblox 提示版本过旧或卡在更新界面？按症状选择 App Store、客户端内或手动重装路径，每步带截图、官方来源与核对日期，几分钟恢复进游戏。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#16181d",
+  "theme_color": "#16181d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

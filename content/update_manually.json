@@ -1,0 +1,109 @@
+{
+  "title": "如何在 Mac 上手动更新 Roblox：重装步骤详解",
+  "description": "Roblox 在 Mac 上卡在 outdated version 或自动更新失败时的完整手动重装步骤：退出应用、清缓存、从官网重新下载安装，附每步核对要点。",
+  "h1": "如何在 Mac 上手动更新 Roblox：重装步骤详解",
+  "heroText": "正常情况下 Roblox 桌面客户端启动时会自动更新。只有当它卡在 outdated version、启动就弹更新提示、或自动更新反复失败时，才需要手动重装。这一页给出完整的重装步骤和每一步的核对要点。",
+  "ctas": [
+    {
+      "label": "查看三种更新方法对比",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "什么时候需要手动更新",
+      "body": "Mac 版 Roblox 客户端内置自动更新机制：打开应用时它会对照服务器版本，落后就下载新文件，通常几秒完成。所以“手动更新”实际上是重装——删掉本地的旧程序和缓存文件，再从官网装一份最新的。本站首页另有[三种更新方法与排障指南](/)；步骤整理自 [Roblox 官方帮助文章](https://en.help.roblox.com/hc/en-us/articles/36792120219284)与 [wikiHow 的更新教程](https://www.wikihow.com/Update-Roblox)，读取于 2026-12-21。",
+      "items": [
+        {
+          "title": "需要重装的信号",
+          "body": "启动即提示 Roblox is out of date；点了 Update 按钮后仍然弹同样的提示；更新进度条卡住不动；或者应用打开后直接闪退。遇到其中任何一条，走下面的重装步骤。"
+        },
+        {
+          "title": "不需要重装的情况",
+          "body": "应用能正常进主界面，只是某个新功能没有，多半是功能分批推送，等一两天即可。版本号与官方公告一致就不必折腾。"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "手动重装步骤",
+      "body": "全程大约五分钟。你的账号数据存在 Roblox 服务器上，重装不影响已购物品和好友列表，放心操作。",
+      "steps": [
+        {
+          "title": "1. 完全退出 Roblox",
+          "body": "点击菜单栏 Roblox → Quit Roblox，或按 Cmd+Q。如果卡死，用 Cmd+Option+Esc 强制退出。后台残留的更新进程会让新安装包装不上，这一步不能跳。"
+        },
+        {
+          "title": "2. 删除旧应用",
+          "body": "打开“应用程序”文件夹，把 Roblox 拖进废纸篓。注意只删应用本身，不要动用户文件夹里的其他内容。"
+        },
+        {
+          "title": "3. 清理本地缓存",
+          "body": "在 Finder 按 Cmd+Shift+G，输入 ~/Library/Application Support/Roblox，把这个文件夹整个删掉。里面是过期的版本文件，正是更新循环的常见根源。清理缓存后重装才能保证拿到全新文件。"
+        },
+        {
+          "title": "4. 从官网重新下载",
+          "body": "用浏览器打开 roblox.com，登录后进入任意游戏页面点击游玩，站点会自动引导下载最新的 Mac 安装包；或在下载页直接获取。只从 roblox.com 官网下载，不要用第三方站的安装包。"
+        },
+        {
+          "title": "5. 安装并验证",
+          "body": "双击安装包，把 Roblox 拖入应用程序文件夹，首次打开时在系统弹窗里点“打开”。进游戏后能正常加载，说明 outdated version 提示已解除。"
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "title": "版本要求与常见卡点",
+      "body": "重装解决了绝大多数更新问题，剩下的失败通常和系统版本或网络有关。",
+      "items": [
+        {
+          "title": "macOS 版本下限",
+          "body": "Roblox 客户端对新 macOS 版本有最低要求，系统太旧时官网不再提供可用的安装包，先在“系统设置 → 通用 → 软件更新”里升级系统。"
+        },
+        {
+          "title": "从 App Store 安装的情况",
+          "body": "Mac App Store 不分发 Roblox 客户端，App Store 里搜到的是 iOS 版。如果你是在 iPhone 或 iPad 上遇到更新问题，去 App Store 的已购更新页刷新即可，与本页步骤无关。"
+        },
+        {
+          "title": "更新循环仍然出现",
+          "body": "清缓存重装后仍弹 outdated version，换一次网络（或关掉代理）再启动一次；企业或校园网络常拦截客户端的更新域名。各方法的取舍见首页[排障指南](/)。"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "手动更新会丢我的 Robux 或物品吗？",
+      "answer": "不会。你的账号、Robux、服装和好友全部保存在 Roblox 服务器上，本地只存程序文件和缓存。删掉 ~/Library/Application Support/Roblox 只清除客户端文件，重新登录后数据原样恢复。"
+    },
+    {
+      "question": "为什么 Roblox 不能像普通 Mac 应用那样自动更新？",
+      "answer": "它有自动更新，只是更新文件走自己的服务器，不走 Mac App Store。当本地版本文件损坏或网络拦截了更新域名时，自动更新会失败并反复弹出提示，这时重装是唯一可靠的办法。"
+    },
+    {
+      "question": "重装后还是提示 outdated version 怎么办？",
+      "answer": "先确认安装包来自 roblox.com 官网而不是旧文件。然后换一个网络环境启动客户端，或在 Finder 前往 ~/Library/Caches 里删除 Roblox 相关缓存再试。仍失败可把你的 macOS 版本和提示截图发到[联系页](/contact/)，我们补充进步骤。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "如何在 Mac 上手动更新 Roblox：重装步骤详解",
+    "author": {
+      "@type": "Organization",
+      "name": "How to Update Roblox on Macbook 看下这个站 值不值得做"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "How to Update Roblox on Macbook 看下这个站 值不值得做"
+    },
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Roblox",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "macOS"
+    }
+  }
+}

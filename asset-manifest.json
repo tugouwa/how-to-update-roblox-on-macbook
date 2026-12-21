@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/site-atmosphere.png",
+    "/images/slots/home-hero.png",
+    "/images/vision-manifest.json",
+    "/images/entities/path-auto-update.svg",
+    "/images/entities/path-quit-relaunch.svg",
+    "/images/entities/path-reinstall.svg"
+  ],
+  "missing": []
+}

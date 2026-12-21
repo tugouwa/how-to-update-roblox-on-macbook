@@ -1,0 +1,768 @@
+{
+  "title": "如何在 MacBook 上更新 Roblox：三种方法与排障指南",
+  "description": "被 Roblox 提示版本过旧或卡在更新界面？按症状选择 App Store、客户端内或手动重装路径，每步带截图、官方来源与核对日期，几分钟恢复进游戏。",
+  "brandName": "How to Update Roblox on MacBook",
+  "domain": "how-to-update-roblox-on-macbook.shipsite-preview.dev",
+  "language": "zh",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "如何在 MacBook 上更新 Roblox：三条路径与排障",
+    "description": "Mac 上的 Roblox 本应在启动时自动更新，卡住时只看到「版本过旧」提示。三条路径依次修复：重新启动、彻底退出、重装。2026-12-21 已核对。",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "更新教程",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "5f6bc798ee0e6ad47f2596c1104e5c2732e7ae58131af4a3a223465377428c49",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:598a0d65781a7ec323b732a1c6f8167984f8c7132f1f2427b880cec415d43d61",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  },
+  {
+    "path": "/update-manually/",
+    "contentKey": "update_manually",
+    "title": "如何在 Mac 上手动更新 Roblox：重装步骤详解",
+    "description": "Roblox 在 Mac 上卡在 outdated version 或自动更新失败时的完整手动重装步骤：退出应用、清缓存、从官网重新下载安装，附每步核对要点。",
+    "index": true,
+    "canonical": "/update-manually/",
+    "navLabel": "手动更新",
+    "role": "guide",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/update-manually/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e5e30d87c36edf89b7e5d3a56ddb2ee0e3235eb0ee037032d140fff5febd3b77",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:919a9bae0336a9eb9cc90a5d6fe0730fc7ee6c4e59875379fedbfc36212d35ac",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "联系本站：反馈失效步骤或补充信息 | How to Update Roblox on Macbook 看下这个站 值不值得做",
+    "description": "某个步骤在你的 Mac 上不再有效？通过下方表单告诉我们页面、步骤编号和现象，我们会核对并更新指南。",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "联系",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "97ddc782e4a705d307e018003f25311cd6e5495a0265eb2b3eee63336c92113d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:1d79e3a5c633eee3b562029eb28a61e75b776f6107aea5131e8ecb7174672d3a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "隐私政策 | How to Update Roblox on Macbook 看下这个站 值不值得做",
+    "description": "本站不设账号、不卖广告位。本页说明联系表单提交的信息如何保存、保留多久以及如何删除。",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "隐私政策",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5a1546c6606fff1ea9c95e0c2ea5a62acfbc3b7f56acda7fb51c01f64f5add05",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:41bc2d2453f819ed008b90b1fbc635b54e2f94f6ac1eb5bfb271342e54a36f51",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "使用条款 | How to Update Roblox on Macbook 看下这个站 值不值得做",
+    "description": "本站为非官方粉丝参考站，与 Roblox Corporation 无隶属关系。使用本站内容即视为接受本页条款。",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "使用条款",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d569abdccc84b0640ea587d7988587bcaae5fb6d76915b55db61f7fac99022d5",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:7999494af21f863eb0d93b2dc64e41b38558d26c1cf937d2ada217ed0bcfc96b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie 说明 | How to Update Roblox on Macbook 看下这个站 值不值得做",
+    "description": "本站不使用广告或追踪 Cookie，只有联系表单提交所需的必要存储。本页说明如何清除它们。",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie 说明 | How to Update Roblox on Macbook 看下这个站 值不值得做",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "50ce921116ddb11e343e24f5affeb07f85db4a4e0880919dcd2c402a53b79153",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:17b9d86a3afac0392438c5d535af9a229e490ff032462e9041938142175e2d9d",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  }
+],
+  "nav": [
+  {
+    "label": "更新教程",
+    "href": "/"
+  },
+  {
+    "label": "手动更新",
+    "href": "/update-manually/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#16181d",
+  "surface": "#20242d",
+  "text": "#f2efe8",
+  "accent": "#ffb454",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "一条内容主轴：标题与选择卡构成首屏，证据卡与时间线沿同一左缘向下展开，侧注浮在右栏",
+  "navigationModel": "页眉三链接（更新教程/手动更新/联系），其余页面只进页脚；页脚是全站地图",
+  "heroComposition": "紧凑标题一行 + 一行直接答案与核对日期，紧接整宽工具卡，无图片无徽章在标题之上",
+  "radiusFamily": "两档：14px 给卡与工具框，10px 给控件与徽章",
+  "buttonGeometry": "单一琥珀实色填充、10px 圆角、最小 48px 高；次级动作用带下划线的文字链接",
+  "surfaceTreatment": "卡与工具框是地面之上一个色阶的实色面板，1px 边线，不投影；投影只给浮层",
+  "backgroundTexture": "无纹理；「更新环」母题只存在于品牌标志、实体图标与选中态上",
+  "dataDisplay": "路径与状态以徽章 + 表行呈现，核对日期紧随表题；手机上表格化为带标签的行卡",
+  "iconLanguage": "琥珀圆角方块（Dock 图标形）内的 4px 粗单色线条记号，一套母题",
+  "sectionSequence": [
+    "hero",
+    "tool",
+    "paths",
+    "steps",
+    "faq",
+    "actions",
+    "footer"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "路径行选中后淡入并上移 8px",
+    "徽章状态切换时颜色过渡 200ms",
+    "无循环动画"
+  ],
+  "typeScale": 1.4,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 48,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#16181d",
+    "surface": "#20242d",
+    "text": "#f2efe8",
+    "accent": "#ffb454",
+    "secondary": "#57c9b8",
+    "gradient": {
+      "angle": 150,
+      "from": "#322b24",
+      "to": "#5c472e"
+    },
+    "font": "'Noto Sans SC',system-ui,'PingFang SC',sans-serif",
+    "headingFont": "Outfit,'Noto Sans SC',sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "一行紧凑标题，下接工具卡；短答案在工具卡下方以普通段落出现，不上加任何徽章或眉线",
+    "cards": "三张路径卡与结论卡只靠色阶成形，无 1px 外框、无图标瓦片；状态徽章统一为青色胶囊",
+    "table": "桌面为带行线的真实表格（唯一允许线条的地方），行 hover 变色；手机上收成带 data-label 的行卡，不横向挤",
+    "tool": "一个整块填充色卡（比页面深一档，无描边），内含一个全宽症状下拉与就地出现的结果行；下拉与输入框保留 2px 可见边（真实",
+    "steps": "普通数字序号（与正文同字号），不做 01/02 装饰；每步是一张填充色卡",
+    "footer": "无顶部分隔线，靠色阶与空隙与正文分开；三组链接左对齐，页脚说明限宽"
+  },
+  "aestheticDirection": "程序坞暗色控制台",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.2
+    },
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 1,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "版本过旧，三条路走完。",
+    "lede": "按症状选一条修复路径，每步带官方来源与核对日期，几分钟回到游戏。"
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "紧凑标题一行，下随一行直接答案与核对日期",
+        "source": "answer",
+        "emphasis": "lead",
+        "motion": "载入时不动作，保持安静"
+      },
+      {
+        "type": "tool",
+        "variant": "整块选择卡：一行大号下拉选症状，选中后在同一卡内就地亮出对应路径行（路径名、耗时、状态徽章、来源与核对日期），无新页面无",
+        "label": "按症状找路径",
+        "capability": "symptom-paths",
+        "motion": "选中后路径行淡入并上移 8px"
+      },
+      {
+        "type": "row",
+        "collapse": "stack",
+        "children": [
+          {
+            "type": "cards",
+            "variant": "三条路径卡：每卡顶部一块琥珀 Dock 方块实体图标，下方路径名、适用症状、耗时与状态徽章",
+            "source": "paths",
+            "emphasis": "lead",
+            "span": 8
+          },
+          {
+            "type": "aside",
+            "span": 4,
+            "sticky": true,
+            "children": [
+              {
+                "type": "statusStrip",
+                "variant": "安静侧注：全表最近核对日期与三条路径总览，一条入口链接去手动更新页",
+                "source": "paths"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "timeline",
+        "variant": "六步时间线：编号为正文大小的序号（无 01/02 装饰），每步标题加粗界面元素名，卡内右侧留操作要点",
+        "source": "steps",
+        "mobilePresentation": "priority"
+      },
+      {
+        "type": "faq",
+        "variant": "折叠问答，首条展开；答案不重复上方事实"
+      },
+      {
+        "type": "actions",
+        "variant": "收尾条：一个主链接「查看重装完整步骤」去 /update-manually/，指向工具卡的次级文字链接放其旁"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/update-manually/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "紧凑标题一行，下随一行说明：什么情况下才需要手动重装",
+          "source": "answer",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "variant": "两栏：正文一栏，需要/不需要重装的信号作为两张对照小卡并排",
+          "source": "answer"
+        },
+        {
+          "type": "steps",
+          "variant": "五步编号步骤，每步标题即界面元素名（Cmd+Q、应用程序、~/Library 路径），步骤间留距不画线",
+          "source": "steps",
+          "mobilePresentation": "priority"
+        },
+        {
+          "type": "cards",
+          "variant": "三张安静卡：macOS 版本下限、App Store 误区、更新循环仍出现",
+          "source": "notes"
+        },
+        {
+          "type": "actions",
+          "variant": "收尾条：一个主链接「查看三种更新方法对比」回首页"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "紧凑标题一行，下随一行说明",
+          "source": "what-to-write",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "collapse": "stack",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "三类不能处理的问题卡：账号封禁、充值购买、游戏内 bug，各指向官方渠道",
+                  "source": "what-we-cannot-help"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "一栏正文：谁在维护这个站",
+          "source": "who-runs-this"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "紧凑标题一行",
+          "source": "what-we-collect",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "variant": "单栏阅读文档，三节按冻结文案顺序",
+          "source": "what-we-collect"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "紧凑标题一行",
+          "source": "unofficial",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "variant": "单栏阅读文档，三节按冻结文案顺序",
+          "source": "unofficial"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "紧凑标题一行",
+          "source": "what-we-store",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "variant": "单栏阅读文档，两节按冻结文案顺序",
+          "source": "what-we-store"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "紧凑标题一行，下随一行直接答案与核对日期",
+          "source": "answer",
+          "emphasis": "lead",
+          "motion": "载入时不动作，保持安静"
+        },
+        {
+          "type": "tool",
+          "variant": "整块选择卡：一行大号下拉选症状，选中后在同一卡内就地亮出对应路径行（路径名、耗时、状态徽章、来源与核对日期），无新页面无",
+          "label": "按症状找路径",
+          "capability": "symptom-paths",
+          "motion": "选中后路径行淡入并上移 8px"
+        },
+        {
+          "type": "row",
+          "collapse": "stack",
+          "children": [
+            {
+              "type": "cards",
+              "variant": "三条路径卡：每卡顶部一块琥珀 Dock 方块实体图标，下方路径名、适用症状、耗时与状态徽章",
+              "source": "paths",
+              "emphasis": "lead",
+              "span": 8
+            },
+            {
+              "type": "aside",
+              "span": 4,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "statusStrip",
+                  "variant": "安静侧注：全表最近核对日期与三条路径总览，一条入口链接去手动更新页",
+                  "source": "paths"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "variant": "六步时间线：编号为正文大小的序号（无 01/02 装饰），每步标题加粗界面元素名，卡内右侧留操作要点",
+          "source": "steps",
+          "mobilePresentation": "priority"
+        },
+        {
+          "type": "faq",
+          "variant": "折叠问答，首条展开；答案不重复上方事实"
+        },
+        {
+          "type": "actions",
+          "variant": "收尾条：一个主链接「查看重装完整步骤」去 /update-manually/，指向工具卡的次级文字链接放其旁"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "symptom-paths",
+    "title": "按症状找更新路径",
+    "summary": "访客在下拉框里选自己遇到的现象，页面在路径数据集里过滤出对应的一条修复路径行就地展示",
+    "operation": "dataset-query",
+    "params": {
+      "source": "paths",
+      "pageSize": 10,
+      "searchColumns": [
+        "0",
+        "1"
+      ],
+      "statusFilter": true
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "选择仅在本页内使用，不上报到任何第三方",
+    "inputs": [],
+    "outputs": [
+      {
+        "kind": "table",
+        "label": "对应的修复路径"
+      }
+    ],
+    "states": {
+      "idle": "下拉框空置，卡内提示「选一个症状，路径就地出现」",
+      "working": "本地过滤即时完成，行淡入",
+      "success": "对应路径行亮出：路径名、适用症状、耗时、状态徽章、来源链接与核对日期",
+      "error": "数据不可用时显示一行说明与手动更新页链接",
+      "empty": "无匹配症状时列出三条路径全部行"
+    },
+    "validation": [
+      {
+        "id": "symptom-required",
+        "rule": "必须选择一个症状",
+        "message": "选一个症状，路径就地出现"
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 1024,
+      "notes": "纯本地数据集过滤，无网络请求"
+    },
+    "telemetry": [
+      "task-start",
+      "task-complete",
+      "source-click"
+    ]
+  }
+],
+  "toolSpecs": [],
+  "runtimeRequirements": {"requiresCapability":false,"requiredCapabilityOperations":[],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "d3d092726ae99c89553d4919d0b47b305c133910a2ecf30e657d13046de25ff2",
+  "assetPlan": [
+  {
+    "path": "/images/slots/home-hero.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "hero subject",
+    "source": "https://images.pexels.com/photos/34406247/pexels-photo-34406247.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/close-up-of-a-macbook-air-keyboard-and-screen-34406247/",
+    "license": "pexels-license",
+    "attribution": "Guilherme Pedrosa via Pexels",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "置于首页 hero 文字右侧的克制尺寸插图，暗底上琥珀与青绿两色，不压过工具卡",
+    "shape": "圆角矩形画幅，四角 24px 圆角"
+  },
+  {
+    "path": "/images/site-atmosphere.png",
+    "subject": "atmospheric scene matching the committed aesthetic register",
+    "purpose": "",
+    "alt": "atmospheric background scene",
+    "source": "https://images.pexels.com/photos/7943507/pexels-photo-7943507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/kid-in-a-green-shirt-playing-a-matching-game-7943507/",
+    "license": "pexels-license",
+    "attribution": "Nicola Barts via Pexels",
+    "kind": "decorative",
+    "role": "atmospheric-background",
+    "route": null,
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/path-auto-update.svg",
+    "subject": "",
+    "purpose": "",
+    "alt": "entity icon",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "path-auto-update",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/path-quit-relaunch.svg",
+    "subject": "",
+    "purpose": "",
+    "alt": "entity icon",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "path-quit-relaunch",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/path-reinstall.svg",
+    "subject": "",
+    "purpose": "",
+    "alt": "entity icon",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "path-reinstall",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#16181d;--surface:#20242d;--surface-alt:#272c36;--text:#f2efe8;--muted:#b9b4a9;--accent:#ffb454;--on-accent:#241503;--secondary:#57c9b8;--line:#323844;--radius:14px;--radius-sm:10px}html{color-scheme:dark}body{background:var(--background);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.8;overflow-wrap:anywhere}h1,h2,h3{font-family:var(--headingFont);font-weight:700;line-height:1.35;letter-spacing:0;text-wrap:balance}a{color:var(--secondary)}a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}::selection{background:var(--accent);color:var(--on-accent)} .ss-header-row{display:flex;align-items:center;gap:24px;white-space:nowrap}.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--text);text-decoration:none}.brand img{width:34px;height:34px;border-radius:9px}.ss-header-links{display:flex;gap:26px;margin-left:auto}@media (max-width:430px){.ss-header-links{gap:14px}.ss-header-links a{font-size:14px}} .ss-tool,.duo-card,aside.sticky,ol.steps li{background:var(--surface);border:none;border-radius:var(--radius);padding:24px}.ss-tool select{appearance:none;width:100%;min-height:48px;background:var(--surface-alt);border:2px solid var(--line);border-radius:var(--radius-sm);color:var(--text);padding:10px 40px 10px 14px;font-size:16px;font-family:inherit}.ss-tool select:hover{border-color:var(--accent)} .ss-section{padding-block:56px}table{border-collapse:collapse;width:100%}caption{caption-side:top;text-align:left;color:var(--muted);padding-bottom:8px}th{color:var(--muted);text-align:left;padding:10px 14px;font-size:14px}td{padding:12px 14px;vertical-align:top}tbody tr{border-bottom:1px solid var(--line)}tr:hover td{background:var(--surface)} .chip{background:var(--secondary);color:#0e2420;font-weight:600;font-size:13px;padding:2px 12px;border-radius:999px} ol.steps{list-style:none;counter-reset:s;padding:0}ol.steps li{display:flex;gap:16px;margin-bottom:14px}ol.steps li::before{content:counter(s);font-family:var(--headingFont);font-weight:700;color:var(--accent)} @media (max-width:640px){table.data-card{display:block}table.data-card thead{display:none}table.data-card tr{display:block;background:var(--surface);border-radius:var(--radius);padding:14px;margin-bottom:12px}table.data-card td{display:flex;justify-content:space-between;gap:16px;padding:4px 0;border:none}table.data-card td::before{content:attr(data-label);color:var(--muted);font-size:13px}}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "symptom-paths"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap"],
+  "ogImage": "/images/slots/home-hero.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "指南",
+    "links": [
+      {
+        "label": "更新教程",
+        "href": "/"
+      },
+      {
+        "label": "手动重装步骤",
+        "href": "/update-manually/"
+      }
+    ]
+  },
+  {
+    "title": "信任与法律",
+    "links": [
+      {
+        "label": "联系站长",
+        "href": "/contact/"
+      },
+      {
+        "label": "使用条款",
+        "href": "/terms/"
+      },
+      {
+        "label": "隐私政策",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Cookie 说明",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "本站是玩家自建的非官方参考站，与 Roblox Corporation 无隶属、赞助或背书关系，Roblox 名称与商标归其所有者所有；客户端更新可能让个别步骤失效，使用前请核对页首的核对日期。"
+}

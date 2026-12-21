@@ -1,0 +1,76 @@
+{
+  "title": "联系本站：反馈失效步骤或补充信息 | How to Update Roblox on Macbook 看下这个站 值不值得做",
+  "description": "某个步骤在你的 Mac 上不再有效？通过下方表单告诉我们页面、步骤编号和现象，我们会核对并更新指南。",
+  "h1": "联系本站：反馈失效步骤或补充信息",
+  "heroText": "这个站由一位独立站长维护，专门记录 Roblox 客户端在 MacBook 上的更新与排障方法。游戏每次客户端更新都可能让某个步骤失效——如果你照着指南做却没有得到同样的结果，请写下来，我们核对后更新页面。",
+  "ctas": [
+    {
+      "label": "查看更新排障指南",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "手动重装 Roblox",
+      "href": "/update-manually/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "留言里写什么",
+      "body": "告诉我们你在哪一页、哪一步遇到了问题，越具体越快能修。请尽量写全：",
+      "items": [
+        {
+          "title": "页面与步骤编号",
+          "body": "例如首页排障指南的第 3 步，或手动重装指南里的卸载步骤。"
+        },
+        {
+          "title": "你的系统信息",
+          "body": "macOS 版本（点左上角苹果图标 →「关于本机」可见），以及 MacBook 的机型年份—— 较旧的机型可能不满足 Roblox player 的最低配置要求。"
+        },
+        {
+          "title": "现象与预期",
+          "body": "你做了什么、屏幕上出现了什么（错误提示原文最好），以及你原本期望的结果。"
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "这些事请找 Roblox 官方",
+      "body": "本站只整理更新与排障方法，不是 Roblox 的客服，也和 Roblox Corporation 没有任何隶属关系。以下问题本站无法处理：",
+      "items": [
+        {
+          "title": "账号与封禁",
+          "body": "账号登录、找回、封禁申诉、举报玩家，请在 Roblox 官方支持页面提交工单。"
+        },
+        {
+          "title": "充值与购买",
+          "body": "Robux、会员与消费扣款问题一律走官方渠道，本站不接触任何账号或支付信息。"
+        },
+        {
+          "title": "游戏内的 bug",
+          "body": "某个游戏体验里卡住、掉线、画面异常，属于该游戏或客户端本身的问题，请到官方论坛或开发者页面反馈。"
+        }
+      ]
+    },
+    {
+      "id": "who-runs-this",
+      "title": "谁在维护这个站",
+      "body": "一个由站长个人独立运营的非官方参考站。站长自己也在 MacBook 上玩 Roblox，把每次客户端更新、重装和排障中验证过的方法写成指南；留言表单由站点自己的后台保存，只有站长能看到。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "name": "联系本站：反馈失效步骤或补充信息",
+    "publisher": {
+      "@type": "Organization",
+      "name": "How to Update Roblox on Macbook 看下这个站 值不值得做"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "How to Update Roblox on Macbook 看下这个站 值不值得做"
+    }
+  }
+}
