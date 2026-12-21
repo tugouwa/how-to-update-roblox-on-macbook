@@ -16,9 +16,9 @@ function normalizePath(path: string | undefined): string {
   return trimmed.replace(/\/+$/, "") || "/";
 }
 
-export function SiteHeader({ config }: { config: SiteConfig }) {
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
   const t = uiStringsFor(config.language);
-  const current = normalizePath(usePathname());
+  const current = normalizePath(currentPath ?? usePathname());
   const contact = config.routes.find((r) => r.path === "/contact/");
   return (
     <header className="ss-header">
