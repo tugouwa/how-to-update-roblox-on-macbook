@@ -75,14 +75,13 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           if (section.id === "paths" && table) {
             return (
               <section key={section.id} className="ss-section" id="paths">
-                <div className="ss-container split">
-                  <div>
-                    <h2>{section.title}</h2>
-                    <Paragraphs text={section.body} />
-                    <ItemsCards items={section.items ?? []} icons={icons} />
+                <div className="ss-container">
+                  <h2>{section.title}</h2>
+                  <Paragraphs text={section.body} />
+                  <ItemsCards items={section.items ?? []} icons={icons} />
+                  <div className="split">
                     <DataTable table={table} />
-                  </div>
-                  <aside className="sticky">
+                    <aside className="sticky">
                     <strong>{t.asideSourceHeading}</strong>
                     <p>{formatMessage(t.asideCheckedLine, { date: table.lastCheckedAt ?? "" })}</p>
                     <ul>
@@ -91,7 +90,8 @@ export default function HomePage({ content, config }: NativeRouteProps) {
                       ))}
                     </ul>
                     <p><a href="/update-manually/">{t.asideLinkText}</a></p>
-                  </aside>
+                    </aside>
+                  </div>
                 </div>
               </section>
             );
@@ -103,14 +103,6 @@ export default function HomePage({ content, config }: NativeRouteProps) {
                 <div className="ss-container band-narrow">
                   <h2>{section.title}</h2>
                   <Paragraphs text={section.body} />
-                  <ol className="flow-strip" aria-label={`${section.title} 一览`}>
-                    {steps.map((s, i) => (
-                      <li key={i}>
-                        <span className="flow-num" aria-hidden="true">{i + 1}</span>
-                        <span>{s.title}</span>
-                      </li>
-                    ))}
-                  </ol>
                   <StepsList steps={steps} />
                 </div>
               </section>

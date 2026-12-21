@@ -83,8 +83,8 @@ input::placeholder, textarea::placeholder { color: var(--muted); }
 }
 
 /* ── Chrome: footer (tone step, no divider line) ──────────────────────── */
-.ss-footer { background: var(--surface); margin-top: 64px; }
-.ss-footer-inner { max-width: 1120px; margin-inline: auto; padding: 44px 24px 12px; }
+.ss-footer { background: var(--surface); margin-top: 40px; }
+.ss-footer-inner { max-width: 1120px; margin-inline: auto; padding: 36px 24px 12px; }
 .ss-footer-cols { display: flex; flex-wrap: wrap; gap: 36px 72px; }
 .ss-footer-group { min-width: 170px; }
 .ss-footer-group h3 { font-size: 15px; margin: 0 0 4px; }
@@ -95,7 +95,7 @@ input::placeholder, textarea::placeholder { color: var(--muted); }
 .ss-footer-small { max-width: 1120px; margin-inline: auto; padding: 20px 24px 36px; color: var(--muted); font-size: 13px; }
 
 /* ── Page rhythm ──────────────────────────────────────────────────────── */
-.ss-section { max-width: 1120px; margin-inline: auto; padding: 56px 24px; }
+.ss-section { max-width: 1120px; margin-inline: auto; padding: 44px 24px; }
 .ss-band { max-width: 820px; margin-inline: auto; }
 
 /* ── Home hero: one compact headline, then the tool ───────────────────── */
@@ -160,19 +160,6 @@ ul.plain li { margin-bottom: 14px; }
 ul.plain h3 { margin: 0 0 6px; }
 ul.plain p { color: var(--muted); margin: 0; }
 
-/* ── Steps flow strip: the whole path at a glance above the detail ────── */
-ol.flow-strip {
-  list-style: none; margin: 20px 0 0; padding: 0;
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
-}
-ol.flow-strip li {
-  display: flex; align-items: baseline; gap: 10px;
-  background: var(--surface); border-radius: var(--radius-sm);
-  padding: 12px 14px; font-weight: 600; font-size: 15px;
-}
-.flow-num { color: var(--accent); font-size: 20px; font-weight: 700; min-width: 20px; }
-@media (max-width: 760px) { ol.flow-strip { grid-template-columns: 1fr; } }
-
 /* ── Steps timeline: plain numbers, one filled card per step ──────────── */
 ol.steps { margin: 24px 0 0; max-width: 820px; }
 ol.steps li::before { font-size: 20px; min-width: 28px; }
@@ -184,7 +171,7 @@ table { margin: 20px 0; font-size: 16px; }
 caption { font-size: 14px; }
 table.data-card { width: 100%; max-width: 820px; border-collapse: separate; border-spacing: 0; background: var(--surface); border-radius: var(--radius-sm); }
 table.data-card caption { caption-side: top; text-align: left; color: var(--muted); padding: 0 4px 12px; }
-table.data-card th, table.data-card td { padding: 12px 18px; text-align: left; vertical-align: top; }
+table.data-card th, table.data-card td { padding: 10px 16px; text-align: left; vertical-align: top; }
 table.data-card th { font-size: 14px; font-weight: 600; color: var(--muted); }
 table.data-card td { border-top: 1px solid var(--line); }
 table.data-card td:first-child { font-weight: 600; }
@@ -231,6 +218,10 @@ table.data-card td:first-child { font-weight: 600; }
 .btn-ghost:hover { background: var(--surface-hover); }
 .btn-ghost:active { background: var(--surface-active); }
 .btn[aria-busy="true"] { opacity: 0.75; cursor: progress; }
+/* The hero tool is a flex column (app/frame.css), which stretches children
+   across: the run button keeps its own width so it reads as a button, not a
+   banner (its solid accent fill is the tool's one primary action). */
+.ss-tool > .btn { align-self: flex-start; }
 .link-quiet {
   display: inline-flex; align-items: center; min-height: 24px;
   color: var(--secondary); text-decoration: underline; text-underline-offset: 3px;
@@ -246,7 +237,7 @@ table.data-card td:first-child { font-weight: 600; }
 .contact-form .field-hint { color: var(--muted); font-size: 14px; margin: 0; }
 .contact-form input[type="email"], .contact-form textarea {
   appearance: none; width: 100%; min-height: 48px;
-  background: var(--surface-alt); border: 2px solid var(--line);
+  background: var(--surface-alt); border: 2px solid var(--field-line);
   border-radius: var(--radius-sm); color: var(--text);
   padding: 10px 14px; font-size: 16px; font-family: inherit;
 }
