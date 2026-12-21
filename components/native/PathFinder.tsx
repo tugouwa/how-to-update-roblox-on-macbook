@@ -32,11 +32,9 @@ export default function PathFinder({ dataset, t }: Props) {
 
   const run = useCallback(
     async (symptom: string) => {
-      if (!symptom) {
-        setMatched(null);
-        setState("idle");
-        return;
-      }
+      // An empty needle is a valid query: dataset-query with no symptom
+      // matches every published row, so the action always reaches a
+      // terminal state (success or error), never back to idle.
       setState("working");
       const contract = capabilityById(CONTRACT_ID);
       const runner = capabilityRunners[CONTRACT_ID];
@@ -104,11 +102,7 @@ export default function PathFinder({ dataset, t }: Props) {
         data-jtbd-action="dataset-query"
         aria-busy={state === "working"}
         onClick={() => {
-          if (!symptom) {
-            setRequired(true);
-            return;
-          }
-          setRequired(false);
+          setRequired(!symptom);
           void run(symptom);
         }}
       >
