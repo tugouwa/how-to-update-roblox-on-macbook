@@ -97,12 +97,21 @@ export default function HomePage({ content, config }: NativeRouteProps) {
             );
           }
           if (section.id === "steps") {
+            const steps = section.steps ?? [];
             return (
               <section key={section.id} className="ss-section" id="steps">
                 <div className="ss-container band-narrow">
                   <h2>{section.title}</h2>
                   <Paragraphs text={section.body} />
-                  <StepsList steps={section.steps ?? []} />
+                  <ol className="flow-strip" aria-label={`${section.title} 一览`}>
+                    {steps.map((s, i) => (
+                      <li key={i}>
+                        <span className="flow-num" aria-hidden="true">{i + 1}</span>
+                        <span>{s.title}</span>
+                      </li>
+                    ))}
+                  </ol>
+                  <StepsList steps={steps} />
                 </div>
               </section>
             );

@@ -28,6 +28,7 @@ export default function PathFinder({ dataset, t }: Props) {
   const [state, setState] = useState<ToolState>("idle");
   const [symptom, setSymptom] = useState("");
   const [matched, setMatched] = useState<DatasetRow[] | null>(null);
+  const [required, setRequired] = useState(false);
 
   const run = useCallback(
     async (symptom: string) => {
@@ -83,6 +84,7 @@ export default function PathFinder({ dataset, t }: Props) {
       <select
         id="symptom"
         name="symptom"
+        data-tool-input="symptom"
         value={symptom}
         onChange={(e) => {
           setSymptom(e.target.value);
@@ -96,8 +98,33 @@ export default function PathFinder({ dataset, t }: Props) {
           </option>
         ))}
       </select>
+      <button
+        type="button"
+        className="btn btn-primary tool-run"
+        data-jtbd-action="dataset-query"
+        aria-busy={state === "working"}
+        onClick={() => {
+          if (!symptom) {
+            setRequired(true);
+            return;
+          }
+          setRequired(false);
+          void run(symptom);
+        }}
+      >
+        {state === "working" ? t.toolWorkingLabel : t.toolRunLabel}
+      </button>
+      {required ? (
+        <p className="ss-hint" data-hint="symptom-required" role="status">
+          {t.toolRequiredHint}
+        </p>
+      ) : null}
       {hint ? <p className="ss-hint">{hint}</p> : null}
-      <div aria-live="polite">
+      <div
+        aria-live="polite"
+        data-tool-output=""
+        data-state={matched && matched.length && state !== "working" ? "success" : "idle"}
+      >
         {state === "error" ? (
           <p className="ss-hint" role="status">
             {t.toolDataError}

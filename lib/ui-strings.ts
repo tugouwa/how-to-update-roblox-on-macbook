@@ -27,6 +27,9 @@ const primary = {
   toolRegionLabel: "按症状找更新路径",
   toolFieldLabel: "你现在遇到哪种情况",
   toolFieldPlaceholder: "选一个症状，路径就地出现",
+  toolRunLabel: "查找对应路径",
+  toolWorkingLabel: "正在查找…",
+  toolRequiredHint: "先在上方选一个症状，再点「查找对应路径」。",
   toolHint: "三条路径按顺序试，核对日期 {date}",
   toolResultTitle: "对应的修复路径",
   toolDurationLabel: "通常耗时",
@@ -48,7 +51,7 @@ const primary = {
   // Home closing band
   closingTitle: "还有没覆盖到的情况？",
   closingLine: "对照三条路径仍未解决时，把你的 macOS 版本和现象写给我们，核对后更新对应页面。",
-  closingBackLabel: "回到上面的症状选择",
+  closingBackLabel: "回到上面的症状选择，查找对应路径",
   closingFeedbackLabel: "步骤失效？反馈给我们",
   faqHeading: "常见问题",
 
