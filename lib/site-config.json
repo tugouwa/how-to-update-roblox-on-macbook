@@ -794,7 +794,9 @@
     }
   ],
   "footerNote": "本站是玩家自建的非官方参考站，与 Roblox Corporation 无隶属、赞助或背书关系，Roblox 名称与商标归其所有者所有；客户端更新可能让个别步骤失效，使用前请核对页首的核对日期。",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-45PMQ5606N"
-  }
+  },
+  "googleSiteVerification": "3QOpPrnMvpP9MR_fAyKUcLRMiTsEQDzIcUPQnLkblw0"
 }
