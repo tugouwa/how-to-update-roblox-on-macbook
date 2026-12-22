@@ -50,7 +50,7 @@ const primary = {
 
   // Home closing band
   closingTitle: "还有没覆盖到的情况？",
-  closingLine: "对照三条路径仍未解决时，把你的 macOS 版本和现象写给我们，核对后更新对应页面。",
+  closingLine: "对照三条路径仍未解决时，把你的 macOS 版本、试过的路径和现象写给我们，核对后更新对应页面。",
   closingBackLabel: "回到上面的症状选择，查找对应路径",
   closingFeedbackLabel: "步骤失效？反馈给我们",
 

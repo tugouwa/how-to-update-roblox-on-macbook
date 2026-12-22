@@ -109,6 +109,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
                   <Paragraphs text={section.body} />
                   <FlowDiagram flow={(section.flows ?? [])[0]} />
                   <StepsList steps={steps} />
+                  {section.table ? <DataTable table={section.table} /> : null}
                   <FlowDiagram flow={(section.flows ?? [])[1]} />
                 </div>
               </section>

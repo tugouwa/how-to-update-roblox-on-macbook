@@ -111,7 +111,7 @@ input::placeholder, textarea::placeholder { color: var(--muted); }
 .ss-hero-head { margin: 0 auto 12px; }
 /* Full-bleed band on the tool's own section: the tool holds the screen
    directly under the headline; its controls stay centred inside the band. */
-section.ss-tool.ss-hero-tool { background: var(--surface-alt); padding: 64px 24px; }
+section.ss-tool.ss-hero-tool { background: var(--surface-alt); padding: 78px 24px; }
 .ss-hero-tool > * { max-width: 640px; margin-left: auto; margin-right: auto; }
 @media (max-width: 700px) { .ss-hero-tool { padding: 32px 16px; } }
 .hero-media {
