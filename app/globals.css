@@ -58,6 +58,9 @@ img { max-width: 100%; height: auto; }
 h1 { font-size: clamp(28px, 4.5vw, 44px); margin: 0 0 12px; }
 h2 { font-size: clamp(22px, 3vw, 30px); margin: 0 0 10px; }
 h3 { font-size: 19px; margin: 0 0 6px; }
+/* The display treatment: headings carry the site's display face at weight 700
+   (design direction: Outfit for Latin display, Noto Sans SC for CJK). */
+h1, h2, h3 { font-family: var(--headingFont); font-weight: 700; }
 p { margin: 0 0 12px; text-wrap: pretty; }
 input::placeholder, textarea::placeholder { color: var(--muted); }
 
@@ -97,6 +100,8 @@ input::placeholder, textarea::placeholder { color: var(--muted); }
 /* ── Page rhythm ──────────────────────────────────────────────────────── */
 .ss-section { max-width: 1120px; margin-inline: auto; padding: 44px 24px; }
 .ss-band { max-width: 820px; margin-inline: auto; }
+/* Reading width for guide pages: ~45 CJK characters a line at body size. */
+.band-narrow { max-width: 820px; margin-inline: auto; }
 
 /* ── Home hero: one compact headline, then the tool ───────────────────── */
 .ss-hero { max-width: 1120px; margin-inline: auto; padding: 44px 24px 8px; text-align: center; }
