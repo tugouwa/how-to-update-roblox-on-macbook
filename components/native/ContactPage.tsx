@@ -8,7 +8,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { ContactForm } from "@/components/native/ContactForm";
 import { CtaButtons, Inline, ItemsCards, ItemsPlain, Paragraphs } from "@/components/native/blocks";
 
-export default function ContactPage({ content, config }: NativeRouteProps) {
+export default function ContactPage({ content, config, route }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const whatToWrite = content.sections.find((s) => s.id === "what-to-write");
   const cannotHelp = content.sections.find((s) => s.id === "what-we-cannot-help");
@@ -22,6 +22,9 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
           <div className="ss-container band-narrow">
             <h1>{content.h1}</h1>
             <p className="lede"><Inline text={content.heroText} /></p>
+            {route.lastModified ? (
+              <p className="doc-meta">最后更新：<time dateTime={route.lastModified}>{route.lastModified}</time></p>
+            ) : null}
           </div>
         </section>
 

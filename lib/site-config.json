@@ -9,7 +9,7 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "如何在 MacBook 上更新 Roblox：三条路径与排障",
+      "title": "How To Update Roblox On Macbook 看下这个站 值不值得做：三条路径与排障",
       "description": "Mac 上的 Roblox 本应在启动时自动更新，卡住时只看到「版本过旧」提示。三条路径依次修复：重新启动、彻底退出、重装。2026-12-21 已核对。",
       "index": true,
       "canonical": "/",
@@ -47,7 +47,7 @@
     {
       "path": "/update-manually/",
       "contentKey": "update_manually",
-      "title": "如何在 Mac 上手动更新 Roblox：重装步骤详解",
+      "title": "How To Update Roblox Manually On Mac：重装步骤详解",
       "description": "Roblox 在 Mac 上卡在 outdated version 或自动更新失败时的完整手动重装步骤：退出应用、清缓存、从官网重新下载安装，附每步核对要点。",
       "index": true,
       "canonical": "/update-manually/",
@@ -187,7 +187,7 @@
       "path": "/updates/",
       "contentKey": "updates",
       "role": "guide",
-      "title": "Roblox Mac 客户端更新机制：自动更新、版本核对与日志",
+      "title": "Roblox Mac client updates：自动更新机制、版本核对与日志",
       "description": "Roblox Mac 客户端会在每次启动时自动检查并应用更新。本页为非官方教程，解释这套更新机制如何运作、自动更新与手动更新的区别、如何在 macOS 上核对当前安装的版本，以及更新卡住、反复提示版本过旧时去哪里查看客户端日志，所有条目标注核对日期与来源。",
       "index": true,
       "navLabel": "更新机制",

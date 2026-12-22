@@ -17,7 +17,7 @@
 const primary = {
   // Chrome
   skipToContent: "跳到正文",
-  brandLabel: "更新 Roblox 指南",
+  brandLabel: "How To Update Roblox On Macbook 看下这个站 值不值得做",
   menuLabel: "菜单",
   footerGuideGroup: "指南",
   footerTrustGroup: "信任与法律",
