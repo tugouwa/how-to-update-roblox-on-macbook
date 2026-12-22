@@ -12,6 +12,7 @@ import {
   DataTable,
   Inline,
   ItemsCards,
+  FlowDiagram,
   ItemsPlain,
   PageFaq,
   Paragraphs,
@@ -32,15 +33,18 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           <div className="ss-hero-head">
             <h1>{content.h1}</h1>
           </div>
-          <div className="ss-hero-tool" id="path-finder-wrap">
-            <PathFinder
-              t={t}
-              dataset={{
-                columns: table?.columns ?? [],
-                rows: (table?.rows ?? []).map((r) => ({ cells: r.cells })),
-              }}
-            />
-          </div>
+        </section>
+        <div id="path-finder-wrap">
+          <PathFinder
+            className="ss-hero-tool"
+            t={t}
+            dataset={{
+              columns: table?.columns ?? [],
+              rows: (table?.rows ?? []).map((r) => ({ cells: r.cells })),
+            }}
+          />
+        </div>
+        <section className="ss-hero ss-hero-tail">
           <div className="ss-container hero-media">
             <p className="lede"><Inline text={content.heroText} /></p>
             <figure className="hero-fig">
@@ -103,7 +107,9 @@ export default function HomePage({ content, config }: NativeRouteProps) {
                 <div className="ss-container band-narrow">
                   <h2>{section.title}</h2>
                   <Paragraphs text={section.body} />
+                  <FlowDiagram flow={(section.flows ?? [])[0]} />
                   <StepsList steps={steps} />
+                  <FlowDiagram flow={(section.flows ?? [])[1]} />
                 </div>
               </section>
             );

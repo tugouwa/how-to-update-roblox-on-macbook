@@ -120,6 +120,25 @@ export function DataTable({ table }: { table: PageTable }): ReactNode {
   );
 }
 
+/** A code-drawn flow diagram (frozen copy's `flows`): filled chip nodes
+ *  joined by arrows, captioned below. No hairlines or stroke boxes. */
+export function FlowDiagram({ flow }: { flow?: { caption: string; nodes: string[] } }): ReactNode {
+  if (!flow || !flow.nodes.length) return null;
+  return (
+    <figure className="flow-fig">
+      <div className="flow" role="img" aria-label={flow.caption}>
+        {flow.nodes.map((n, i) => (
+          <Fragment key={i}>
+            {i > 0 ? <span className="flow-arrow" aria-hidden="true">→</span> : null}
+            <span className="flow-node">{n}</span>
+          </Fragment>
+        ))}
+      </div>
+      <figcaption className="figcap">{flow.caption}</figcaption>
+    </figure>
+  );
+}
+
 /** The page's CTAs from the frozen copy: primary as the accent button,
  *  secondary as the quiet surface button. */
 export function CtaButtons({ ctas }: { ctas: PageCta[] }): ReactNode {

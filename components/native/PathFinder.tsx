@@ -20,11 +20,13 @@ type ToolState = "idle" | "working" | "success" | "empty" | "error";
 type Props = {
   dataset: Dataset;
   t: UiStrings;
+  /** Extra classes for the section itself (e.g. the full-bleed hero band). */
+  className?: string;
 };
 
 const CONTRACT_ID = "symptom-paths";
 
-export default function PathFinder({ dataset, t }: Props) {
+export default function PathFinder({ dataset, t, className }: Props) {
   const [state, setState] = useState<ToolState>("idle");
   const [symptom, setSymptom] = useState("");
   const [matched, setMatched] = useState<DatasetRow[] | null>(null);
@@ -70,7 +72,7 @@ export default function PathFinder({ dataset, t }: Props) {
   return (
     <section
       id="path-finder"
-      className="ss-tool"
+      className={className ? `ss-tool ${className}` : "ss-tool"}
       data-capability={CONTRACT_ID}
       data-operation="dataset-query"
       data-state={state}
