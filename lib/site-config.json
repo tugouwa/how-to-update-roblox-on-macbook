@@ -182,12 +182,27 @@
       "copyContractRef": "copy:17b9d86a3afac0392438c5d535af9a229e490ff032462e9041938142175e2d9d",
       "verdict": "not_applicable",
       "lastModified": "2026-12-21"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "role": "guide",
+      "title": "Roblox Mac 客户端更新机制：自动更新、版本核对与日志",
+      "description": "Roblox Mac 客户端会在每次启动时自动检查并应用更新。本页为非官方教程，解释这套更新机制如何运作、自动更新与手动更新的区别、如何在 macOS 上核对当前安装的版本，以及更新卡住、反复提示版本过旧时去哪里查看客户端日志，所有条目标注核对日期与来源。",
+      "index": true,
+      "navLabel": "更新机制",
+      "lastModified": "2026-12-22",
+      "canonical": "/updates/"
     }
   ],
   "nav": [
     {
       "label": "更新教程",
       "href": "/"
+    },
+    {
+      "label": "更新机制",
+      "href": "/updates/"
     },
     {
       "label": "手动更新",
@@ -745,6 +760,10 @@
         {
           "label": "更新教程",
           "href": "/"
+        },
+        {
+          "label": "更新机制",
+          "href": "/updates/"
         },
         {
           "label": "手动重装步骤",
