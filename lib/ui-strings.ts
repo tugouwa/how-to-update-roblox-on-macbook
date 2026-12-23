@@ -53,6 +53,7 @@ const primary = {
   closingLine: "对照三条路径仍未解决时，把你的 macOS 版本、试过的路径和现象写给我们，核对后更新对应页面。",
   closingBackLabel: "回到上面的症状选择，查找对应路径",
   closingFeedbackLabel: "步骤失效？反馈给我们",
+  wontUpdateLabel: "更新失败？按症状排障",
 
   // Symptom-cause matcher (manual-update page tool)
   matcherRegionLabel: "按症状找原因",

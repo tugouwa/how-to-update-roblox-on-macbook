@@ -11,6 +11,7 @@ import PrivacyPage from "./PrivacyPage";
 import TermsPage from "./TermsPage";
 import UpdateManuallyPage from "./UpdateManuallyPage";
 import UpdatesPage from "./UpdatesPage";
+import RobloxWontUpdatePage from "./RobloxWontUpdatePage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -30,5 +31,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/terms/": TermsPage,
   "/update-manually/": UpdateManuallyPage,
   "/updates/": UpdatesPage,
+  "/roblox-wont-update/": RobloxWontUpdatePage,
 };
 

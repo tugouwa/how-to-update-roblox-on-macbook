@@ -193,6 +193,17 @@
       "navLabel": "更新机制",
       "lastModified": "2026-12-22",
       "canonical": "/updates/"
+    },
+    {
+      "path": "/roblox-wont-update/",
+      "contentKey": "roblox-wont-update",
+      "role": "guide",
+      "title": "Roblox Won't Update On Mac：卡住与失败更新排障指南",
+      "description": "Roblox 在 Mac 上更新不了怎么办：按症状排障（卡在更新界面、重试循环、报错提示），常见原因、快速修复、手动重装兜底与 FAQ。",
+      "index": true,
+      "navLabel": "更新失败排障",
+      "lastModified": "2026-12-23",
+      "canonical": "/roblox-wont-update/"
     }
   ],
   "nav": [
@@ -207,6 +218,10 @@
     {
       "label": "手动更新",
       "href": "/update-manually/"
+    },
+    {
+      "label": "更新失败排障",
+      "href": "/roblox-wont-update/"
     }
   ],
   "navGroups": [],
@@ -768,6 +783,10 @@
         {
           "label": "手动重装步骤",
           "href": "/update-manually/"
+        },
+        {
+          "label": "更新失败排障",
+          "href": "/roblox-wont-update/"
         }
       ]
     },

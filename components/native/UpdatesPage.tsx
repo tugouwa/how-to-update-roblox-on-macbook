@@ -51,6 +51,9 @@ export default function UpdatesPage({ content, config }: NativeRouteProps) {
           <div className="ss-container">
             <div className="closing-actions">
               <CtaButtons ctas={content.ctas} />
+              <a className="link-quiet" href="/roblox-wont-update/">
+                {t.wontUpdateLabel}
+              </a>
               <a className="link-quiet" href="/contact/">{t.closingFeedbackLabel}</a>
             </div>
           </div>
