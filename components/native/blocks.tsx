@@ -5,7 +5,7 @@
 import { Fragment, type ReactNode } from "react";
 import type { PageCta, PageSection, PageTable } from "@/lib/content";
 
-type Item = { title: string; body: string };
+type Item = { title: string; body: string; rows?: { label: string; text: string }[] };
 
 /** [text](href) inside frozen copy becomes a real link. */
 export function Inline({ text }: { text: string }): ReactNode {
@@ -89,7 +89,18 @@ export function ItemsPlain({ items }: { items: Item[] }): ReactNode {
       {items.map((item, i) => (
         <li key={i}>
           <h3><Inline text={item.title} /></h3>
-          <p><Inline text={item.body} /></p>
+          {item.rows?.length ? (
+            <dl className="plain-rows">
+              {item.rows.map((row, j) => (
+                <div key={j} className="plain-row">
+                  <dt><Inline text={row.label} /></dt>
+                  <dd><Inline text={row.text} /></dd>
+                </div>
+              ))}
+            </dl>
+          ) : (
+            <p><Inline text={item.body} /></p>
+          )}
         </li>
       ))}
     </ul>
