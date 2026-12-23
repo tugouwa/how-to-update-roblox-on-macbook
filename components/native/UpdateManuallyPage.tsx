@@ -44,6 +44,9 @@ export default function UpdateManuallyPage({ content, config }: NativeRouteProps
         {symptoms ? (
           <section className="ss-section" id={symptoms.id}>
             <div className="ss-container band-narrow">
+              {/* Frozen copy shard names this block #answer; the section's own
+                  id stays `symptoms` (the matcher's links point at it). */}
+              <span className="anchor" id="answer" />
               <h2>{symptoms.title}</h2>
               <SymptomMatcher t={t} />
               <Paragraphs text={symptoms.body} />
@@ -76,6 +79,8 @@ export default function UpdateManuallyPage({ content, config }: NativeRouteProps
         {reinstall ? (
           <section className="ss-section" id={reinstall.id}>
             <div className="ss-container band-narrow">
+              {/* Frozen shard: this 5-step reinstall block is #steps. */}
+              <span className="anchor" id="steps" />
               <h2>{reinstall.title}</h2>
               <Paragraphs text={reinstall.body} />
               <StepsList steps={reinstall.steps ?? []} />
@@ -96,6 +101,8 @@ export default function UpdateManuallyPage({ content, config }: NativeRouteProps
         {logs ? (
           <section className="ss-section" id={logs.id}>
             <div className="ss-container band-narrow">
+              {/* Frozen shard: the version-requirement / fallback block is #notes. */}
+              <span className="anchor" id="notes" />
               <h2>{logs.title}</h2>
               <Paragraphs text={logs.body} />
               <StepsList steps={logs.steps ?? []} />

@@ -102,10 +102,19 @@ input::placeholder, textarea::placeholder { color: var(--muted); }
 .ss-footer-small { max-width: 1120px; margin-inline: auto; padding: 20px 24px 36px; color: var(--muted); font-size: 13px; }
 
 /* ── Page rhythm ──────────────────────────────────────────────────────── */
-.ss-section { max-width: 1120px; margin-inline: auto; padding: 44px 24px; }
+/* One spacing token governs the room between sections: frame.css zeroes the
+   top padding of every pair of adjacent .ss-section siblings, so each pair is
+   spaced by exactly var(--ss-section) — no per-section overrides. */
+.ss-section { max-width: 1120px; margin-inline: auto; padding: var(--ss-section) 24px; }
 .ss-band { max-width: 820px; margin-inline: auto; }
 /* Reading width for guide pages: ~45 CJK characters a line at body size. */
 .band-narrow { max-width: 960px; margin-inline: auto; }
+/* Legal/guide body copy (privacy, terms, cookies) reads one measure narrower:
+   ~48 CJK characters a line at body size (45–75 range). */
+.doc-body { max-width: 860px; }
+/* Extra anchor targets the frozen copy's jump links point at (#answer,
+   #steps, #notes). Zero-height, placed just before the section heading. */
+.anchor { display: block; height: 0; scroll-margin-block-start: 84px; }
 
 /* ── Home hero: one compact headline, then the tool ───────────────────── */
 /* First screen at desktop: one compact headline, then the tool — the lead,
@@ -115,12 +124,25 @@ input::placeholder, textarea::placeholder { color: var(--muted); }
 .ss-hero-head { margin: 0 auto 12px; }
 /* Full-bleed band on the tool's own section: the tool holds the screen
    directly under the headline; its controls stay centred inside the band. */
-section.ss-tool.ss-hero-tool { background: var(--surface-alt); padding: 78px 24px; }
+section.ss-tool.ss-hero-tool { background: var(--surface-alt); padding: var(--ss-section) 24px; }
 .ss-hero-tool > * { max-width: 640px; margin-left: auto; margin-right: auto; }
-@media (max-width: 700px) { .ss-hero-tool { padding: 32px 16px; } }
+/* The hero-tail band keeps no padding of its own: the rhythm token above and
+   the next section's own padding space it like every other pair. */
+.ss-hero-tail { padding-top: 0; }
+/* Narrow screens: the tool sits in one filled card with a visible edge, not a
+   full-bleed band — the same filled-panel treatment the other cards use. */
+@media (max-width: 700px) {
+  section.ss-tool.ss-hero-tool {
+    padding: 24px 16px;
+    background: var(--surface);
+    border-radius: var(--radius);
+    margin-inline: 12px;
+  }
+}
 .hero-media {
   display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start;
-  max-width: 1120px; margin: 26px auto 0; text-align: left;
+  /* One reading measure across the page: the same 960px band every section uses. */
+  max-width: 960px; margin: 26px auto 0; text-align: left;
 }
 .hero-media .lede { color: var(--muted); margin: 0; }
 .hero-fig { margin: 0; }
@@ -220,7 +242,7 @@ table.data-card td:first-child { font-weight: 600; }
 .ss-faq-answer { color: var(--muted); margin-top: 10px; }
 
 /* ── Closing band ─────────────────────────────────────────────────────── */
-.closing-band { background: var(--surface); border-radius: var(--radius); padding: 28px; max-width: 960px; margin: 0 auto; }
+.closing-band { background: var(--surface); border-radius: var(--radius); /* 960px of text, the page's one measure: the container lands at 1000px, so 20px side padding */ padding: 28px 20px; max-width: 1016px; margin: 0 auto; }
 .closing-band h2 { margin-bottom: 8px; }
 .closing-actions { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 14px; }
 

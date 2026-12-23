@@ -79,7 +79,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           if (section.id === "paths" && table) {
             return (
               <section key={section.id} className="ss-section" id="paths">
-                <div className="ss-container">
+                <div className="ss-container band-narrow">
                   <h2>{section.title}</h2>
                   <Paragraphs text={section.body} />
                   <ItemsCards items={section.items ?? []} icons={icons} />
